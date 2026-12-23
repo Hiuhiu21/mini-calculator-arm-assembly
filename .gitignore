@@ -1,0 +1,24 @@
+# OS & editor files
+.DS_Store
+__MACOSX/
+Thumbs.db
+desktop.ini
+*.lock
+*.log
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+
+# Large / submission / media / slide files (excluded per user preference)
+*.zip
+*.pptx
+*.mp4
+*.jpg
+Group4_FinalExam_INS314802_Report.docx
+Mini Calculator using ARM Assembly.md
+
+# Local working / reference directories
+projects/
+tài liệu tkhao/
